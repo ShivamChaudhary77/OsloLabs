@@ -8,6 +8,7 @@ export default function Navbar() {
       <div>
         <Link to="/" style={linkStyle}>Home</Link>
         <Link to="/about" style={linkStyle}>About</Link>
+        <Link to="/blog" style={linkStyle}>Blogs</Link>
         <Link to="/contact" style={linkStyle}>Contact us</Link>
       </div>
       <div>
