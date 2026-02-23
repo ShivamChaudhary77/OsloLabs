@@ -5,11 +5,102 @@ body {
     sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
-  background: linear-gradient(135deg, #FF8904 0%, #FF6467 100%);
+  /* background: linear-gradient(135deg, #FF8904 0%, #FF6467 100%); */
+  
 
+}
+@media screen and (min-width:600px) {
+  body{
+    padding: 0px 50px 0px 50px;
+  }
+  h1{
+    font-size: 48px;
+  }
 }
 
 code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
+}
+
+h1,h2,h3,h4{
+  font-family: Work Sans;
+}
+
+
+/* About us page */
+
+.service-card {
+  border: 1px solid rgba(0, 0, 0, 0.06);
+  transition: all 0.3s ease;
+}
+
+.service-card:hover {
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+  transform: translateY(-3px);
+}
+
+/* Animated Gradient Background */
+.animated-gradient-box {
+  position: relative;
+  border-radius: 14px;
+  min-height: 300px;
+  overflow: hidden;
+  padding: 2px; /* space for animated border */
+}
+
+/* Animated Border */
+.animated-gradient-box::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 14px;
+  padding: 1px;
+  background: linear-gradient(
+    120deg,
+    #b07cff,
+    #ff7d71,
+    #ffe761,
+    #b07cff
+  );
+  background-size: 300% 300%;
+  animation: borderAnimation 12s ease infinite;
+  -webkit-mask:
+    linear-gradient(#000 0 0) content-box,
+    linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+}
+
+/* Inner Background */
+.animated-gradient-content {
+  border-radius: 12px;
+  min-height: 300px;
+  background: radial-gradient(
+    70% 80% at 35% 25%,
+    #b07cff 0%,
+    #ff7d71 30%,
+    #ffe761 60%,
+    #ffffff 100%
+  );
+  background-size: 200% 200%;
+  animation: gradientMove 18s ease infinite;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Background movement */
+@keyframes gradientMove {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* Border animation */
+@keyframes borderAnimation {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
 }
